@@ -18,7 +18,6 @@ Ažurirano: 22.12.2026.
 1. veličina auta - dovoljno mali da na parkiralištu lako uparkiram, dovoljno mjesta za putnike i prtljažnik
 2. benzinac - ne želim hybrid 
 3. manualni mjenjač - ne želim automatik
-4. snaga 101 KS - dovoljna snaga
 
 
 - sa čime nisam zadovoljan:
