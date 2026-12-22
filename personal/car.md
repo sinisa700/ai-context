@@ -24,3 +24,4 @@ Ažurirano: 22.12.2026.
 1. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
 2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce
 3. stakla se često magle po zimi iako klima radi
+4. 101 KS - to je minimum snage koje treba imati 
