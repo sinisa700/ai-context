@@ -18,10 +18,10 @@ Ažurirano: 22.12.2026.
 1. veličina auta - dovoljno mali da na parkiralištu lako uparkiram, dovoljno mjesta za putnike i prtljažnik
 2. benzinac - ne želim hybrid 
 3. manualni mjenjač - ne želim automatik
+4. snaga 101 KS - dovoljna snaga
 
 
 - sa čime nisam zadovoljan:
-1. stakla se često magle po zimi iako klima radi - 1.prioritet 
-2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce - 2.prioritet
-3. 101 KS - to je minimum snage koje treba imati 
-4. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
+1. stakla se često magle po zimi iako klima radi - 1.prioritet kod odabira novog auta
+2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce - 2.prioritet kod odabira novog auta
+3. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
