@@ -15,7 +15,10 @@ Ažurirano: 22.12.2026.
 - Kod savjeta za održavanje, dijelove, ulja i servisne intervale uvijek uzmi u obzir konkretnu izvedbu **1.2 TCe (74 kW, 2010.)** i trenutnu kilometražu.
 
 - sa čime sam zadovoljan:
-1. veličina auta - dovoljno mali da na parkiralištu lako uparkiram, dovoljno mjesta za putnike i prtljažnik 
+1. veličina auta - dovoljno mali da na parkiralištu lako uparkiram, dovoljno mjesta za putnike i prtljažnik
+2. benzinac - ne želim hybrid 
+3. manualni mjenjač - ne želim automatik
+
 
 - sa čime nisam zadovoljan:
 1. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
