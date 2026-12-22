@@ -6,6 +6,10 @@ Ažurirano: 22.12.2026.
 - **Godina proizvodnje:** 2010.
 - **Motor:** benzin, 1.2 TCe (100 KS / 74 kW)
 - **Kilometraža:** 185.000 km (stanje na dan 22.12.2026.)
+- **Prtljažnik:** 288 litara s podignutom stražnjom klupom.
+- **Prtljažnik s preklopljenim stražnjim sjedalima:** do 1.038 litara.
+- **Dužina automobila:** 4.032 mm, odnosno 4,03 m
+- **Razmak od tla (klirens):** približno 120 mm, odnosno 12 cm
 
 ## Napomene za AI agente
 - Kod savjeta za održavanje, dijelove, ulja i servisne intervale uvijek uzmi u obzir konkretnu izvedbu **1.2 TCe (74 kW, 2010.)** i trenutnu kilometražu.
