@@ -21,8 +21,8 @@ Ažurirano: 22.12.2026.
 
 
 - sa čime nisam zadovoljan:
-1. stakla (najviše prednja stakla) se često magle u jesen i zimu (pogotovo ako pada kiša) iako je klima (A/C) uključena - 1.prioritet kod odabira novog auta
-2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce - 2.prioritet kod odabira novog auta
-3. auto jako buči u brzoj vožnji na autoputu, ne čujem ni radio ni suputnike
+1. stakla (najviše prednja stakla) se često magle u jesen i zimu (pogotovo ako pada kiša) iako je klima (A/C) uključena - 1.prioritet kod odabira novog auta - prilikom istraživanja provjeriti iskustva korisnika 
+2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce - 2.prioritet kod odabira novog auta - prilikom istraživanja provjeriti iskustva korisnika 
+3. auto jako buči u brzoj vožnji na autoputu, ne čujem ni radio ni suputnike - prilikom istraživanja provjeriti iskustva korisnika 
 4. radio nema bluetooth 
 5. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
