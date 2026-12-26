@@ -5,6 +5,7 @@ Ažurirano: 22.12.2026.
 - **Model:** Renault Clio III (5 vrata)
 - **Godina proizvodnje:** 2010.
 - **Motor:** benzin, 1.2 TCe (100 KS / 74 kW)
+- **Mjenjač:** manualni, 5 brzina 
 - **Kilometraža:** 185.000 km (stanje na dan 22.12.2026.)
 - **Prtljažnik:** 288 litara s podignutom stražnjom klupom.
 - **Prtljažnik s preklopljenim stražnjim sjedalima:** do 1.038 litara.
