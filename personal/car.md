@@ -23,4 +23,6 @@ Ažurirano: 22.12.2026.
 - sa čime nisam zadovoljan:
 1. stakla se često magle po zimi iako klima radi - 1.prioritet kod odabira novog auta
 2. stakla puštaju previše sunčeve svjetlosti, a imam osjetljive oči na sunce - 2.prioritet kod odabira novog auta
-3. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
+3. auto jako buči u brzoj vožnji na autoputu, ne čujem ni radio ni suputnike
+4. radio nema bluetooth 
+5. visina podvozja-zapinje za zemlju i kamenje na makadamskim i šumskim cestama
